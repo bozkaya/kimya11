@@ -1,0 +1,5 @@
+Dizgi isteği (Halise/Kimya11-11-12-2026/haliseresim): H2CO3, H3O+, OH-, NH4+ uzay dolgu modelleri.
+GaussView kaynağı bulunmadı; GaussView renk ve ışığıyla ışın izlenerek üretildi:
+  python3 MEBprogram/araclar/duzelt/gv_render.py <klasor>
+Şeffaf arka plan, 600 dpi, ortak ölçek (1 Å = 260 piksel). Geometriler: H3O+ O-H 0,98 Å, H-O-H 113°;
+OH- 0,97 Å; NH4+ düzgün dörtyüzlü, N-H 1,03 Å; H2CO3 cis-cis düzlemsel (C=O 1,20, C-O 1,34, O-H 0,97 Å).
